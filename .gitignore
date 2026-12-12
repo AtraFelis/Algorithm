@@ -2,8 +2,9 @@ codetree/
 .claude/
 generate-java-sourcepaths.ps1
 
-# Java 컴파일 결과물
+# 컴파일 결과물
 *.class
+*.exe
 
 # 빌드 디렉터리
 build/
@@ -15,3 +16,7 @@ bin/
 .vscode/
 .idea/
 *.iml
+.classpath
+.project
+
+template.md
