@@ -7,20 +7,22 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 1개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 2개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-14 | [1244. 스위치 켜고 끄기](%EB%B0%B1%EC%A4%80/1244.%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EC%BC%9C%EA%B3%A0%20%EB%81%84%EA%B8%B0) | Java 15 | 14356 KB | 107 ms |
 | 2026-12-14 | [1075. 나누기](%EB%B0%B1%EC%A4%80/1075.%20%EB%82%98%EB%88%84%EA%B8%B0) | Java 15 | 17652 KB | 163 ms |
 
 <details>
-<summary>전체 목록 (1문제)</summary>
+<summary>전체 목록 (2문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
-| [1075](https://www.acmicpc.net/problem/1075) | 나누기 | Java 15 | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/1075.%20%EB%82%98%EB%88%84%EA%B8%B0) |
+| [1075](https://www.acmicpc.net/problem/1075) | 나누기 | Java | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/1075.%20%EB%82%98%EB%88%84%EA%B8%B0) |
+| [1244](https://www.acmicpc.net/problem/1244) | 스위치 켜고 끄기 | Java 15 | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/1244.%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EC%BC%9C%EA%B3%A0%20%EB%81%84%EA%B8%B0) |
 
 </details>
 

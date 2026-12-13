@@ -9,6 +9,19 @@
    "time": "163",
    "folder": "1075. 나누기",
    "languages": [
+    "Java"
+   ],
+   "date": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": 1244,
+   "title": "스위치 켜고 끄기",
+   "language": "Java 15",
+   "memory": "14356",
+   "time": "107",
+   "folder": "1244. 스위치 켜고 끄기",
+   "languages": [
     "Java 15"
    ],
    "date": "2026-12-14",
