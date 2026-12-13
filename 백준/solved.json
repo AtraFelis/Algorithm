@@ -1,0 +1,18 @@
+{
+ "about": "백준 확장 프로그램이 README와 stats.svg를 만들 때 쓰는 기록입니다.",
+ "solved": [
+  {
+   "id": 1075,
+   "title": "나누기",
+   "language": "Java 15",
+   "memory": "17652",
+   "time": "163",
+   "folder": "1075. 나누기",
+   "languages": [
+    "Java 15"
+   ],
+   "date": "2026-12-14",
+   "updated": "2026-12-14"
+  }
+ ]
+}
