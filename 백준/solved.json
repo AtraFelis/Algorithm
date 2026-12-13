@@ -22,6 +22,19 @@
    "time": "107",
    "folder": "1244. 스위치 켜고 끄기",
    "languages": [
+    "Java"
+   ],
+   "date": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": 2304,
+   "title": "창고 다각형",
+   "language": "Java 15",
+   "memory": "14420",
+   "time": "111",
+   "folder": "2304. 창고 다각형",
+   "languages": [
     "Java 15"
    ],
    "date": "2026-12-14",
