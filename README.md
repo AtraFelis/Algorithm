@@ -4,6 +4,8 @@
 - 몇몇 문제는 풀이도 올라갑니다. (어려웠던 문제, 신박한 문제, 새로운 알고리즘을 알게되었을 때)
   - https://atrafelis.tistory.com/
 
+---
+
 <!-- boj-extension:start -->
 ![백준 풀이 통계: 맞은 문제 1개](%EB%B0%B1%EC%A4%80/stats.svg)
 
