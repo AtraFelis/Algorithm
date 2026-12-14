@@ -117,6 +117,19 @@
    ],
    "date": "2026-12-15",
    "updated": "2026-12-15"
+  },
+  {
+   "id": 10163,
+   "title": "색종이",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "25280",
+   "time": "259",
+   "folder": "10163. 색종이",
+   "languages": [
+    "Java 8 (OpenJDK)"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15"
   }
  ]
 }
