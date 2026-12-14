@@ -12,7 +12,7 @@ public class Main {
         int n = Integer.parseInt(br.readLine());
         StringTokenizer st = new StringTokenizer(br.readLine());
 
-        List<Integer> list = new LinkedList<>();
+        List<Integer> list = new ArrayList<>();
         for(int i = 1; i <= n; i++) {
             list.add(list.size() - Integer.parseInt(st.nextToken()), i);
         }
