@@ -74,6 +74,19 @@
    "time": "205",
    "folder": "2491. 수열",
    "languages": [
+    "Java"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": 2559,
+   "title": "수열",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "23500",
+   "time": "235",
+   "folder": "2559. 수열",
+   "languages": [
     "Java 8 (OpenJDK)"
    ],
    "date": "2026-12-15",
