@@ -87,6 +87,19 @@
    "time": "235",
    "folder": "2559. 수열",
    "languages": [
+    "Java"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": 2564,
+   "title": "경비원",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "14348",
+   "time": "96",
+   "folder": "2564. 경비원",
+   "languages": [
     "Java 8 (OpenJDK)"
    ],
    "date": "2026-12-15",
