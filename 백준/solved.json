@@ -100,6 +100,19 @@
    "time": "96",
    "folder": "2564. 경비원",
    "languages": [
+    "Java"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": 2605,
+   "title": "줄 세우기",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "14296",
+   "time": "119",
+   "folder": "2605. 줄 세우기",
+   "languages": [
     "Java 8 (OpenJDK)"
    ],
    "date": "2026-12-15",
