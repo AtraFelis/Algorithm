@@ -61,10 +61,23 @@
    "time": "101",
    "folder": "2477. 참외밭",
    "languages": [
-    "Java 8 (OpenJDK)"
+    "Java"
    ],
    "date": "2026-12-14",
    "updated": "2026-12-14"
+  },
+  {
+   "id": 2491,
+   "title": "수열",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "22840",
+   "time": "205",
+   "folder": "2491. 수열",
+   "languages": [
+    "Java 8 (OpenJDK)"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15"
   }
  ]
 }
