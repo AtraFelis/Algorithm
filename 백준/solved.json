@@ -7,7 +7,7 @@
    "language": "Java 15",
    "memory": "17652",
    "time": "163",
-   "folder": "1075. 나누기",
+   "folder": "Java/1075. 나누기",
    "languages": [
     "Java"
    ],
@@ -20,7 +20,7 @@
    "language": "Java 15",
    "memory": "14356",
    "time": "107",
-   "folder": "1244. 스위치 켜고 끄기",
+   "folder": "Java/1244. 스위치 켜고 끄기",
    "languages": [
     "Java"
    ],
@@ -33,7 +33,7 @@
    "language": "Java 15",
    "memory": "14420",
    "time": "111",
-   "folder": "2304. 창고 다각형",
+   "folder": "Java/2304. 창고 다각형",
    "languages": [
     "Java"
    ],
@@ -46,7 +46,7 @@
    "language": "Java 15",
    "memory": "14280",
    "time": "103",
-   "folder": "2309. 일곱 난쟁이",
+   "folder": "Java/2309. 일곱 난쟁이",
    "languages": [
     "Java"
    ],
@@ -59,7 +59,7 @@
    "language": "Java 8 (OpenJDK)",
    "memory": "14332",
    "time": "101",
-   "folder": "2477. 참외밭",
+   "folder": "Java/2477. 참외밭",
    "languages": [
     "Java"
    ],
@@ -72,7 +72,7 @@
    "language": "Java 8 (OpenJDK)",
    "memory": "22840",
    "time": "205",
-   "folder": "2491. 수열",
+   "folder": "Java/2491. 수열",
    "languages": [
     "Java"
    ],
@@ -85,7 +85,7 @@
    "language": "Java 8 (OpenJDK)",
    "memory": "23500",
    "time": "235",
-   "folder": "2559. 수열",
+   "folder": "Java/2559. 수열",
    "languages": [
     "Java"
    ],
@@ -98,7 +98,7 @@
    "language": "Java 8 (OpenJDK)",
    "memory": "14348",
    "time": "96",
-   "folder": "2564. 경비원",
+   "folder": "Java/2564. 경비원",
    "languages": [
     "Java"
    ],
@@ -111,7 +111,7 @@
    "language": "Java 8 (OpenJDK)",
    "memory": "14324",
    "time": "96",
-   "folder": "2605. 줄 세우기",
+   "folder": "Java/2605. 줄 세우기",
    "languages": [
     "Java"
    ],
@@ -124,7 +124,7 @@
    "language": "Java 8 (OpenJDK)",
    "memory": "25280",
    "time": "259",
-   "folder": "10163. 색종이",
+   "folder": "Java/10163. 색종이",
    "languages": [
     "Java"
    ],
@@ -137,7 +137,7 @@
    "language": "Java 8 (OpenJDK)",
    "memory": "14288",
    "time": "99",
-   "folder": "2635. 수 이어가기",
+   "folder": "Java/2635. 수 이어가기",
    "languages": [
     "Java"
    ],
@@ -150,7 +150,7 @@
    "language": "Java 8 (OpenJDK)",
    "memory": "14396",
    "time": "106",
-   "folder": "2578. 빙고",
+   "folder": "Java/2578. 빙고",
    "languages": [
     "Java"
    ],
@@ -163,7 +163,7 @@
    "language": "Java 8 (OpenJDK)",
    "memory": "14352",
    "time": "98",
-   "folder": "2628. 종이자르기",
+   "folder": "Java/2628. 종이자르기",
    "languages": [
     "Java 8 (OpenJDK)"
    ],
