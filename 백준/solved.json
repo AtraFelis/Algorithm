@@ -152,10 +152,23 @@
    "time": "106",
    "folder": "2578. 빙고",
    "languages": [
-    "Java 8 (OpenJDK)"
+    "Java"
    ],
    "date": "2026-12-17",
    "updated": "2026-12-17"
+  },
+  {
+   "id": 2628,
+   "title": "종이자르기",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "14352",
+   "time": "98",
+   "folder": "2628. 종이자르기",
+   "languages": [
+    "Java 8 (OpenJDK)"
+   ],
+   "date": "2026-12-18",
+   "updated": "2026-12-18"
   }
  ]
 }
