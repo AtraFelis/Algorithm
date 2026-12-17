@@ -139,6 +139,19 @@
    "time": "99",
    "folder": "2635. 수 이어가기",
    "languages": [
+    "Java"
+   ],
+   "date": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": 2578,
+   "title": "빙고",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "14396",
+   "time": "106",
+   "folder": "2578. 빙고",
+   "languages": [
     "Java 8 (OpenJDK)"
    ],
    "date": "2026-12-17",
