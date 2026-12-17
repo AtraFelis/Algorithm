@@ -7,7 +7,7 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 13개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 14개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
@@ -20,7 +20,7 @@
 | 2026-12-15 | [2605. 줄 세우기](%EB%B0%B1%EC%A4%80/Java/2605.%20%EC%A4%84%20%EC%84%B8%EC%9A%B0%EA%B8%B0) | Java 8 (OpenJDK) | 14324 KB | 96 ms |
 
 <details>
-<summary>전체 목록 (13문제)</summary>
+<summary>전체 목록 (14문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -34,9 +34,10 @@
 | [2564](https://www.acmicpc.net/problem/2564) | 경비원 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/2564.%20%EA%B2%BD%EB%B9%84%EC%9B%90) |
 | [2578](https://www.acmicpc.net/problem/2578) | 빙고 | Java | 2026-12-17 | [보기](%EB%B0%B1%EC%A4%80/Java/2578.%20%EB%B9%99%EA%B3%A0) |
 | [2605](https://www.acmicpc.net/problem/2605) | 줄 세우기 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/2605.%20%EC%A4%84%20%EC%84%B8%EC%9A%B0%EA%B8%B0) |
-| [2628](https://www.acmicpc.net/problem/2628) | 종이자르기 | Java 8 (OpenJDK) | 2026-12-18 | [보기](%EB%B0%B1%EC%A4%80/Java/2628.%20%EC%A2%85%EC%9D%B4%EC%9E%90%EB%A5%B4%EA%B8%B0) |
+| [2628](https://www.acmicpc.net/problem/2628) | 종이자르기 | Java | 2026-12-18 | [보기](%EB%B0%B1%EC%A4%80/Java/2628.%20%EC%A2%85%EC%9D%B4%EC%9E%90%EB%A5%B4%EA%B8%B0) |
 | [2635](https://www.acmicpc.net/problem/2635) | 수 이어가기 | Java | 2026-12-17 | [보기](%EB%B0%B1%EC%A4%80/Java/2635.%20%EC%88%98%20%EC%9D%B4%EC%96%B4%EA%B0%80%EA%B8%B0) |
 | [10163](https://www.acmicpc.net/problem/10163) | 색종이 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/10163.%20%EC%83%89%EC%A2%85%EC%9D%B4) |
+| [10811](https://www.acmicpc.net/problem/10811) | 바구니 뒤집기 | Python 3 | 2024-04-01 | [보기](%EB%B0%B1%EC%A4%80/Python/10811.%20%EB%B0%94%EA%B5%AC%EB%8B%88%20%EB%92%A4%EC%A7%91%EA%B8%B0) |
 
 </details>
 

@@ -165,10 +165,23 @@
    "time": "98",
    "folder": "Java/2628. 종이자르기",
    "languages": [
-    "Java 8 (OpenJDK)"
+    "Java"
    ],
    "date": "2026-12-18",
    "updated": "2026-12-18"
+  },
+  {
+   "id": 10811,
+   "title": "바구니 뒤집기",
+   "language": "Python 3",
+   "memory": "31120",
+   "time": "44",
+   "folder": "Python/10811. 바구니 뒤집기",
+   "languages": [
+    "Python 3"
+   ],
+   "date": "2024-04-01",
+   "updated": "2024-04-01"
   }
  ]
 }
