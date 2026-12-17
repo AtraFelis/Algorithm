@@ -126,10 +126,23 @@
    "time": "259",
    "folder": "10163. 색종이",
    "languages": [
-    "Java 8 (OpenJDK)"
+    "Java"
    ],
    "date": "2026-12-15",
    "updated": "2026-12-15"
+  },
+  {
+   "id": 2635,
+   "title": "수 이어가기",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "14288",
+   "time": "99",
+   "folder": "2635. 수 이어가기",
+   "languages": [
+    "Java 8 (OpenJDK)"
+   ],
+   "date": "2026-12-17",
+   "updated": "2026-12-17"
   }
  ]
 }
