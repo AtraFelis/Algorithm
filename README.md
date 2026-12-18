@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 121개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 122개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-19 | [1977. 완전제곱수](%EB%B0%B1%EC%A4%80/Python/1977.%20%EC%99%84%EC%A0%84%EC%A0%9C%EA%B3%B1%EC%88%98) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-19 | [1159. 농구 경기](%EB%B0%B1%EC%A4%80/Python/1159.%20%EB%86%8D%EA%B5%AC%20%EA%B2%BD%EA%B8%B0) | Python 3 | 13728 KB | 28 ms |
 | 2026-12-19 | [2754. 학점계산](%EB%B0%B1%EC%A4%80/Python/2754.%20%ED%95%99%EC%A0%90%EA%B3%84%EC%82%B0) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-19 | [2744. 대소문자 바꾸기](%EB%B0%B1%EC%A4%80/Python/2744.%20%EB%8C%80%EC%86%8C%EB%AC%B8%EC%9E%90%20%EB%B0%94%EA%BE%B8%EA%B8%B0) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-19 | [10872. 팩토리얼](%EB%B0%B1%EC%A4%80/Python/10872.%20%ED%8C%A9%ED%86%A0%EB%A6%AC%EC%96%BC) | Python 3 | 13728 KB | 29 ms |
-| 2026-12-19 | [2420. 사파리월드](%EB%B0%B1%EC%A4%80/Python/2420.%20%EC%82%AC%ED%8C%8C%EB%A6%AC%EC%9B%94%EB%93%9C) | Python 3 | 13728 KB | 29 ms |
 
 <details>
-<summary>전체 목록 (121문제)</summary>
+<summary>전체 목록 (122문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -36,7 +36,7 @@
 | [1106](https://www.acmicpc.net/problem/1106) | 호텔 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1106.%20%ED%98%B8%ED%85%94) |
 | [1107](https://www.acmicpc.net/problem/1107) | 리모컨 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/1107.%20%EB%A6%AC%EB%AA%A8%EC%BB%A8) |
 | [1149](https://www.acmicpc.net/problem/1149) | RGB거리 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/1149.%20RGB%EA%B1%B0%EB%A6%AC) |
-| [1159](https://www.acmicpc.net/problem/1159) | 농구 경기 | Python 3 | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/1159.%20%EB%86%8D%EA%B5%AC%20%EA%B2%BD%EA%B8%B0) |
+| [1159](https://www.acmicpc.net/problem/1159) | 농구 경기 | Python | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/1159.%20%EB%86%8D%EA%B5%AC%20%EA%B2%BD%EA%B8%B0) |
 | [1167](https://www.acmicpc.net/problem/1167) | 트리의 지름 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1167.%20%ED%8A%B8%EB%A6%AC%EC%9D%98%20%EC%A7%80%EB%A6%84) |
 | [1238](https://www.acmicpc.net/problem/1238) | 파티 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1238.%20%ED%8C%8C%ED%8B%B0) |
 | [1244](https://www.acmicpc.net/problem/1244) | 스위치 켜고 끄기 | Java | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/Java/1244.%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EC%BC%9C%EA%B3%A0%20%EB%81%84%EA%B8%B0) |
@@ -58,6 +58,7 @@
 | [1916](https://www.acmicpc.net/problem/1916) | 최소비용 구하기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1916.%20%EC%B5%9C%EC%86%8C%EB%B9%84%EC%9A%A9%20%EA%B5%AC%ED%95%98%EA%B8%B0) |
 | [1932](https://www.acmicpc.net/problem/1932) | 정수 삼각형 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/1932.%20%EC%A0%95%EC%88%98%20%EC%82%BC%EA%B0%81%ED%98%95) |
 | [1946](https://www.acmicpc.net/problem/1946) | 신입 사원 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1946.%20%EC%8B%A0%EC%9E%85%20%EC%82%AC%EC%9B%90) |
+| [1977](https://www.acmicpc.net/problem/1977) | 완전제곱수 | Python 3 | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/1977.%20%EC%99%84%EC%A0%84%EC%A0%9C%EA%B3%B1%EC%88%98) |
 | [1991](https://www.acmicpc.net/problem/1991) | 트리 순회 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1991.%20%ED%8A%B8%EB%A6%AC%20%EC%88%9C%ED%9A%8C) |
 | [2096](https://www.acmicpc.net/problem/2096) | 내려가기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2096.%20%EB%82%B4%EB%A0%A4%EA%B0%80%EA%B8%B0) |
 | [2166](https://www.acmicpc.net/problem/2166) | 다각형의 면적 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2166.%20%EB%8B%A4%EA%B0%81%ED%98%95%EC%9D%98%20%EB%A9%B4%EC%A0%81) |

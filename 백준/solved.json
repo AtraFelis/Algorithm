@@ -1569,6 +1569,19 @@
    "time": "28",
    "folder": "Python/1159. 농구 경기",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-19",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": 1977,
+   "title": "완전제곱수",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "27",
+   "folder": "Python/1977. 완전제곱수",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-19",
