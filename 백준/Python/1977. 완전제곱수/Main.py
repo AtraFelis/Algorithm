@@ -14,8 +14,10 @@ end = math.isqrt(n)
 for i in range(start, end + 1):
     nums.append(i ** 2)
 
-if len(nums) == 0:
-    print(-1)
-else :
-    print(sum(nums))
-    print(nums[0])
+# if len(nums) == 0:
+#     print(-1)
+# else :
+#     print(sum(nums))
+#     print(nums[0])
+
+sys.stdout.write("-1" if not nums else f"{sum(nums)}\n{nums[0]}")

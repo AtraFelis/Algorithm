@@ -58,7 +58,7 @@
 | [1916](https://www.acmicpc.net/problem/1916) | 최소비용 구하기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1916.%20%EC%B5%9C%EC%86%8C%EB%B9%84%EC%9A%A9%20%EA%B5%AC%ED%95%98%EA%B8%B0) |
 | [1932](https://www.acmicpc.net/problem/1932) | 정수 삼각형 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/1932.%20%EC%A0%95%EC%88%98%20%EC%82%BC%EA%B0%81%ED%98%95) |
 | [1946](https://www.acmicpc.net/problem/1946) | 신입 사원 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1946.%20%EC%8B%A0%EC%9E%85%20%EC%82%AC%EC%9B%90) |
-| [1977](https://www.acmicpc.net/problem/1977) | 완전제곱수 | Python 3 | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/1977.%20%EC%99%84%EC%A0%84%EC%A0%9C%EA%B3%B1%EC%88%98) |
+| [1977](https://www.acmicpc.net/problem/1977) | 완전제곱수 | Python | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/1977.%20%EC%99%84%EC%A0%84%EC%A0%9C%EA%B3%B1%EC%88%98) |
 | [1991](https://www.acmicpc.net/problem/1991) | 트리 순회 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1991.%20%ED%8A%B8%EB%A6%AC%20%EC%88%9C%ED%9A%8C) |
 | [2096](https://www.acmicpc.net/problem/2096) | 내려가기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2096.%20%EB%82%B4%EB%A0%A4%EA%B0%80%EA%B8%B0) |
 | [2166](https://www.acmicpc.net/problem/2166) | 다각형의 면적 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2166.%20%EB%8B%A4%EA%B0%81%ED%98%95%EC%9D%98%20%EB%A9%B4%EC%A0%81) |
