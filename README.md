@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 119개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 120개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-19 | [2754. 학점계산](%EB%B0%B1%EC%A4%80/Python/2754.%20%ED%95%99%EC%A0%90%EA%B3%84%EC%82%B0) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-19 | [2744. 대소문자 바꾸기](%EB%B0%B1%EC%A4%80/Python/2744.%20%EB%8C%80%EC%86%8C%EB%AC%B8%EC%9E%90%20%EB%B0%94%EA%BE%B8%EA%B8%B0) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-19 | [10872. 팩토리얼](%EB%B0%B1%EC%A4%80/Python/10872.%20%ED%8C%A9%ED%86%A0%EB%A6%AC%EC%96%BC) | Python 3 | 13728 KB | 29 ms |
 | 2026-12-19 | [2420. 사파리월드](%EB%B0%B1%EC%A4%80/Python/2420.%20%EC%82%AC%ED%8C%8C%EB%A6%AC%EC%9B%94%EB%93%9C) | Python 3 | 13728 KB | 29 ms |
 | 2026-12-19 | [5338. 마이크로소프트 로고](%EB%B0%B1%EC%A4%80/Python/5338.%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8%20%EB%A1%9C%EA%B3%A0) | Python 3 | 13728 KB | 24 ms |
-| 2026-12-18 | [2628. 종이자르기](%EB%B0%B1%EC%A4%80/Java/2628.%20%EC%A2%85%EC%9D%B4%EC%9E%90%EB%A5%B4%EA%B8%B0) | Java 8 (OpenJDK) | 14352 KB | 98 ms |
 
 <details>
-<summary>전체 목록 (119문제)</summary>
+<summary>전체 목록 (120문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -85,8 +85,9 @@
 | [2635](https://www.acmicpc.net/problem/2635) | 수 이어가기 | Java | 2026-12-17 | [보기](%EB%B0%B1%EC%A4%80/Java/2635.%20%EC%88%98%20%EC%9D%B4%EC%96%B4%EA%B0%80%EA%B8%B0) |
 | [2667](https://www.acmicpc.net/problem/2667) | 단지번호붙이기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2667.%20%EB%8B%A8%EC%A7%80%EB%B2%88%ED%98%B8%EB%B6%99%EC%9D%B4%EA%B8%B0) |
 | [2738](https://www.acmicpc.net/problem/2738) | 행렬 덧셈 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2738.%20%ED%96%89%EB%A0%AC%20%EB%8D%A7%EC%85%88) |
-| [2744](https://www.acmicpc.net/problem/2744) | 대소문자 바꾸기 | Python 3 | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/2744.%20%EB%8C%80%EC%86%8C%EB%AC%B8%EC%9E%90%20%EB%B0%94%EA%BE%B8%EA%B8%B0) |
+| [2744](https://www.acmicpc.net/problem/2744) | 대소문자 바꾸기 | Python | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/2744.%20%EB%8C%80%EC%86%8C%EB%AC%B8%EC%9E%90%20%EB%B0%94%EA%BE%B8%EA%B8%B0) |
 | [2745](https://www.acmicpc.net/problem/2745) | 진법 변환 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2745.%20%EC%A7%84%EB%B2%95%20%EB%B3%80%ED%99%98) |
+| [2754](https://www.acmicpc.net/problem/2754) | 학점계산 | Python 3 | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/2754.%20%ED%95%99%EC%A0%90%EA%B3%84%EC%82%B0) |
 | [2776](https://www.acmicpc.net/problem/2776) | 암기왕 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2776.%20%EC%95%94%EA%B8%B0%EC%99%95) |
 | [2941](https://www.acmicpc.net/problem/2941) | 크로아티아 알파벳 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2941.%20%ED%81%AC%EB%A1%9C%EC%95%84%ED%8B%B0%EC%95%84%20%EC%95%8C%ED%8C%8C%EB%B2%B3) |
 | [3054](https://www.acmicpc.net/problem/3054) | 피터팬 프레임 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/3054.%20%ED%94%BC%ED%84%B0%ED%8C%AC%20%ED%94%84%EB%A0%88%EC%9E%84) |
