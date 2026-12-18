@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 117개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 118개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-19 | [10872. 팩토리얼](%EB%B0%B1%EC%A4%80/Python/10872.%20%ED%8C%A9%ED%86%A0%EB%A6%AC%EC%96%BC) | Python 3 | 13728 KB | 29 ms |
 | 2026-12-19 | [2420. 사파리월드](%EB%B0%B1%EC%A4%80/Python/2420.%20%EC%82%AC%ED%8C%8C%EB%A6%AC%EC%9B%94%EB%93%9C) | Python 3 | 13728 KB | 29 ms |
 | 2026-12-19 | [5338. 마이크로소프트 로고](%EB%B0%B1%EC%A4%80/Python/5338.%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8%20%EB%A1%9C%EA%B3%A0) | Python 3 | 13728 KB | 24 ms |
 | 2026-12-18 | [2628. 종이자르기](%EB%B0%B1%EC%A4%80/Java/2628.%20%EC%A2%85%EC%9D%B4%EC%9E%90%EB%A5%B4%EA%B8%B0) | Java 8 (OpenJDK) | 14352 KB | 98 ms |
 | 2026-12-18 | [1406. 에디터](%EB%B0%B1%EC%A4%80/Java/1406.%20%EC%97%90%EB%94%94%ED%84%B0) | Java | - | - |
-| 2026-12-17 | [2635. 수 이어가기](%EB%B0%B1%EC%A4%80/Java/2635.%20%EC%88%98%20%EC%9D%B4%EC%96%B4%EA%B0%80%EA%B8%B0) | Java 8 (OpenJDK) | 14288 KB | 99 ms |
 
 <details>
-<summary>전체 목록 (117문제)</summary>
+<summary>전체 목록 (118문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -65,7 +65,7 @@
 | [2304](https://www.acmicpc.net/problem/2304) | 창고 다각형 | Java | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/Java/2304.%20%EC%B0%BD%EA%B3%A0%20%EB%8B%A4%EA%B0%81%ED%98%95) |
 | [2309](https://www.acmicpc.net/problem/2309) | 일곱 난쟁이 | Java | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/Java/2309.%20%EC%9D%BC%EA%B3%B1%20%EB%82%9C%EC%9F%81%EC%9D%B4) |
 | [2343](https://www.acmicpc.net/problem/2343) | 기타 레슨 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2343.%20%EA%B8%B0%ED%83%80%20%EB%A0%88%EC%8A%A8) |
-| [2420](https://www.acmicpc.net/problem/2420) | 사파리월드 | Python 3 | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/2420.%20%EC%82%AC%ED%8C%8C%EB%A6%AC%EC%9B%94%EB%93%9C) |
+| [2420](https://www.acmicpc.net/problem/2420) | 사파리월드 | Python | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/2420.%20%EC%82%AC%ED%8C%8C%EB%A6%AC%EC%9B%94%EB%93%9C) |
 | [2447](https://www.acmicpc.net/problem/2447) | 별 찍기 - 10 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/2447.%20%EB%B3%84%20%EC%B0%8D%EA%B8%B0%20-%2010) |
 | [2448](https://www.acmicpc.net/problem/2448) | 별 찍기 - 11 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2448.%20%EB%B3%84%20%EC%B0%8D%EA%B8%B0%20-%2011) |
 | [2467](https://www.acmicpc.net/problem/2467) | 용액 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2467.%20%EC%9A%A9%EC%95%A1) |
@@ -109,6 +109,7 @@
 | [10798](https://www.acmicpc.net/problem/10798) | 세로읽기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/10798.%20%EC%84%B8%EB%A1%9C%EC%9D%BD%EA%B8%B0) |
 | [10811](https://www.acmicpc.net/problem/10811) | 바구니 뒤집기 | Python | - | [보기](%EB%B0%B1%EC%A4%80/Python/10811.%20%EB%B0%94%EA%B5%AC%EB%8B%88%20%EB%92%A4%EC%A7%91%EA%B8%B0) |
 | [10815](https://www.acmicpc.net/problem/10815) | 숫자 카드 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/10815.%20%EC%88%AB%EC%9E%90%20%EC%B9%B4%EB%93%9C) |
+| [10872](https://www.acmicpc.net/problem/10872) | 팩토리얼 | Python 3 | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/10872.%20%ED%8C%A9%ED%86%A0%EB%A6%AC%EC%96%BC) |
 | [11053](https://www.acmicpc.net/problem/11053) | 가장 긴 증가하는 부분 수열 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/11053.%20%EA%B0%80%EC%9E%A5%20%EA%B8%B4%20%EC%A6%9D%EA%B0%80%ED%95%98%EB%8A%94%20%EB%B6%80%EB%B6%84%20%EC%88%98%EC%97%B4) |
 | [11279](https://www.acmicpc.net/problem/11279) | 최대 힙 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/11279.%20%EC%B5%9C%EB%8C%80%20%ED%9E%99) |
 | [11286](https://www.acmicpc.net/problem/11286) | 절댓값 힙 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/11286.%20%EC%A0%88%EB%8C%93%EA%B0%92%20%ED%9E%99) |

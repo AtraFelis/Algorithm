@@ -1517,6 +1517,19 @@
    "time": "29",
    "folder": "Python/2420. 사파리월드",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-19",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": 10872,
+   "title": "팩토리얼",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "29",
+   "folder": "Python/10872. 팩토리얼",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-19",
