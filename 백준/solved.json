@@ -1504,6 +1504,19 @@
    "time": "24",
    "folder": "Python/5338. 마이크로소프트 로고",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-19",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": 2420,
+   "title": "사파리월드",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "29",
+   "folder": "Python/2420. 사파리월드",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-19",
