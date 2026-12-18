@@ -40,10 +40,10 @@
 
 <text x="240" y="34" class="m in">언어</text>
 <rect class="track" x="240" y="42" width="520" height="8" rx="4"/>
-<g clip-path="url(#bar)"><g class="grow"><rect x="240.0" y="42" width="386.9" height="8" fill="#b07219"/><rect x="628.9" y="42" width="91.0" height="8" fill="#555555"/><rect x="722.0" y="42" width="36.0" height="8" fill="#3572A5"/></g></g>
+<g clip-path="url(#bar)"><g class="grow"><rect x="240.0" y="42" width="388.0" height="8" fill="#b07219"/><rect x="630.0" y="42" width="90.3" height="8" fill="#555555"/><rect x="722.3" y="42" width="35.7" height="8" fill="#3572A5"/></g></g>
 <g class="in" style="animation-delay:.3s">
-  <rect x="240" y="65" width="10" height="10" rx="2" fill="#b07219"/><text x="256" y="74" class="t">Java <tspan class="m">92문제 · 74.8%</tspan></text>
-  <rect x="414" y="65" width="10" height="10" rx="2" fill="#555555"/><text x="430" y="74" class="t">C <tspan class="m">22문제 · 17.9%</tspan></text>
+  <rect x="240" y="65" width="10" height="10" rx="2" fill="#b07219"/><text x="256" y="74" class="t">Java <tspan class="m">93문제 · 75.0%</tspan></text>
+  <rect x="414" y="65" width="10" height="10" rx="2" fill="#555555"/><text x="430" y="74" class="t">C <tspan class="m">22문제 · 17.7%</tspan></text>
   <rect x="588" y="65" width="10" height="10" rx="2" fill="#3572A5"/><text x="604" y="74" class="t">Python <tspan class="m">9문제 · 7.3%</tspan></text>
 </g>
 

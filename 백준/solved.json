@@ -1590,12 +1590,13 @@
   {
    "id": 1271,
    "title": "엄청난 부자2",
-   "language": "Python 3",
-   "memory": "13728",
-   "time": "27",
-   "folder": "Python/1271. 엄청난 부자2",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "17964",
+   "time": "162",
+   "folder": "Java/1271. 엄청난 부자2",
    "languages": [
-    "Python 3"
+    "Python",
+    "Java 8 (OpenJDK)"
    ],
    "date": "2026-12-19",
    "updated": "2026-12-19"
