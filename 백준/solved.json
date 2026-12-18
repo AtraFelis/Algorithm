@@ -1556,6 +1556,19 @@
    "time": "27",
    "folder": "Python/2754. 학점계산",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-19",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": 1159,
+   "title": "농구 경기",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "28",
+   "folder": "Python/1159. 농구 경기",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-19",
