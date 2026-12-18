@@ -95,19 +95,6 @@
   {
    "id": 1051,
    "title": "숫자 정사각형",
-   "language": "C",
-   "memory": null,
-   "time": null,
-   "folder": "C/1051. 숫자 정사각형",
-   "languages": [
-    "C"
-   ],
-   "date": "2026-12-13",
-   "updated": "2026-12-13"
-  },
-  {
-   "id": 1051,
-   "title": "숫자 정사각형",
    "language": "Java",
    "memory": null,
    "time": null,
@@ -750,7 +737,7 @@
    "time": "98",
    "folder": "Java/2628. 종이자르기",
    "languages": [
-    "Java 8 (OpenJDK)"
+    "Java"
    ],
    "date": "2026-12-18",
    "updated": "2026-12-18"
@@ -767,19 +754,6 @@
    ],
    "date": "2026-12-17",
    "updated": "2026-12-17"
-  },
-  {
-   "id": 2667,
-   "title": "단지번호붙이기",
-   "language": "C",
-   "memory": null,
-   "time": null,
-   "folder": "C/2667. 단지번호붙이기",
-   "languages": [
-    "C"
-   ],
-   "date": "2026-12-13",
-   "updated": "2026-12-13"
   },
   {
    "id": 2667,
@@ -1089,19 +1063,6 @@
    "folder": "Java/10815. 숫자 카드",
    "languages": [
     "Java"
-   ],
-   "date": "2026-12-13",
-   "updated": "2026-12-13"
-  },
-  {
-   "id": 11053,
-   "title": "가장 긴 증가하는 부분 수열",
-   "language": "C",
-   "memory": null,
-   "time": null,
-   "folder": "C/11053. 가장 긴 증가하는 부분 수열",
-   "languages": [
-    "C"
    ],
    "date": "2026-12-13",
    "updated": "2026-12-13"
@@ -1521,6 +1482,32 @@
    ],
    "date": "2026-12-13",
    "updated": "2026-12-13"
+  },
+  {
+   "id": 10811,
+   "title": "바구니 뒤집기",
+   "language": "Python",
+   "languages": [
+    "Python"
+   ],
+   "memory": "",
+   "time": "",
+   "date": "",
+   "updated": "",
+   "folder": "Python/10811. 바구니 뒤집기"
+  },
+  {
+   "id": 5338,
+   "title": "마이크로소프트 로고",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "24",
+   "folder": "Python/5338. 마이크로소프트 로고",
+   "languages": [
+    "Python 3"
+   ],
+   "date": "2026-12-19",
+   "updated": "2026-12-19"
   }
  ]
 }
