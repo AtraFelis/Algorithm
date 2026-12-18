@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 122개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 123개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-19 | [1271. 엄청난 부자2](%EB%B0%B1%EC%A4%80/Python/1271.%20%EC%97%84%EC%B2%AD%EB%82%9C%20%EB%B6%80%EC%9E%902) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-19 | [1977. 완전제곱수](%EB%B0%B1%EC%A4%80/Python/1977.%20%EC%99%84%EC%A0%84%EC%A0%9C%EA%B3%B1%EC%88%98) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-19 | [1159. 농구 경기](%EB%B0%B1%EC%A4%80/Python/1159.%20%EB%86%8D%EA%B5%AC%20%EA%B2%BD%EA%B8%B0) | Python 3 | 13728 KB | 28 ms |
 | 2026-12-19 | [2754. 학점계산](%EB%B0%B1%EC%A4%80/Python/2754.%20%ED%95%99%EC%A0%90%EA%B3%84%EC%82%B0) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-19 | [2744. 대소문자 바꾸기](%EB%B0%B1%EC%A4%80/Python/2744.%20%EB%8C%80%EC%86%8C%EB%AC%B8%EC%9E%90%20%EB%B0%94%EA%BE%B8%EA%B8%B0) | Python 3 | 13728 KB | 27 ms |
-| 2026-12-19 | [10872. 팩토리얼](%EB%B0%B1%EC%A4%80/Python/10872.%20%ED%8C%A9%ED%86%A0%EB%A6%AC%EC%96%BC) | Python 3 | 13728 KB | 29 ms |
 
 <details>
-<summary>전체 목록 (122문제)</summary>
+<summary>전체 목록 (123문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -41,6 +41,7 @@
 | [1238](https://www.acmicpc.net/problem/1238) | 파티 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1238.%20%ED%8C%8C%ED%8B%B0) |
 | [1244](https://www.acmicpc.net/problem/1244) | 스위치 켜고 끄기 | Java | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/Java/1244.%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EC%BC%9C%EA%B3%A0%20%EB%81%84%EA%B8%B0) |
 | [1260](https://www.acmicpc.net/problem/1260) | DFS와 BFS | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1260.%20DFS%EC%99%80%20BFS) |
+| [1271](https://www.acmicpc.net/problem/1271) | 엄청난 부자2 | Python 3 | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/1271.%20%EC%97%84%EC%B2%AD%EB%82%9C%20%EB%B6%80%EC%9E%902) |
 | [1316](https://www.acmicpc.net/problem/1316) | 그룹 단어 체커 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1316.%20%EA%B7%B8%EB%A3%B9%20%EB%8B%A8%EC%96%B4%20%EC%B2%B4%EC%BB%A4) |
 | [1325](https://www.acmicpc.net/problem/1325) | 효율적인 해킹 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1325.%20%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8%20%ED%95%B4%ED%82%B9) |
 | [1351](https://www.acmicpc.net/problem/1351) | 무한 수열 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1351.%20%EB%AC%B4%ED%95%9C%20%EC%88%98%EC%97%B4) |
