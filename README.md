@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 129개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 130개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-20 | [4101. 크냐](%EB%B0%B1%EC%A4%80/Python/4101.%20%ED%81%AC%EB%83%90) | Python 3 | 13728 KB | 28 ms |
 | 2026-12-20 | [10699. 오늘 날짜](%EB%B0%B1%EC%A4%80/Python/10699.%20%EC%98%A4%EB%8A%98%20%EB%82%A0%EC%A7%9C) | Python 3 | 13728 KB | 25 ms |
 | 2026-12-20 | [7287. 등록](%EB%B0%B1%EC%A4%80/Python/7287.%20%EB%93%B1%EB%A1%9D) | Python 3 | 13728 KB | 28 ms |
 | 2026-12-20 | [2558. A+B - 2](%EB%B0%B1%EC%A4%80/Python/2558.%20A%2BB%20-%202) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-20 | [2742. 기찍 N](%EB%B0%B1%EC%A4%80/Python/2742.%20%EA%B8%B0%EC%B0%8D%20N) | Python 3 | 20108 KB | 38 ms |
-| 2026-12-20 | [1809. Moo](%EB%B0%B1%EC%A4%80/Golfscript/1809.%20Moo) | Golfscript | 85496 KB | 102 ms |
 
 <details>
-<summary>전체 목록 (129문제)</summary>
+<summary>전체 목록 (130문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -98,6 +98,7 @@
 | [2941](https://www.acmicpc.net/problem/2941) | 크로아티아 알파벳 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2941.%20%ED%81%AC%EB%A1%9C%EC%95%84%ED%8B%B0%EC%95%84%20%EC%95%8C%ED%8C%8C%EB%B2%B3) |
 | [3054](https://www.acmicpc.net/problem/3054) | 피터팬 프레임 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/3054.%20%ED%94%BC%ED%84%B0%ED%8C%AC%20%ED%94%84%EB%A0%88%EC%9E%84) |
 | [3273](https://www.acmicpc.net/problem/3273) | 두 수의 합 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/3273.%20%EB%91%90%20%EC%88%98%EC%9D%98%20%ED%95%A9) |
+| [4101](https://www.acmicpc.net/problem/4101) | 크냐 | Python 3 | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/4101.%20%ED%81%AC%EB%83%90) |
 | [4358](https://www.acmicpc.net/problem/4358) | 생태학 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/4358.%20%EC%83%9D%ED%83%9C%ED%95%99) |
 | [5338](https://www.acmicpc.net/problem/5338) | 마이크로소프트 로고 | Python | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/5338.%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8%20%EB%A1%9C%EA%B3%A0) |
 | [5430](https://www.acmicpc.net/problem/5430) | AC | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/5430.%20AC) |
@@ -115,7 +116,7 @@
 | [10026](https://www.acmicpc.net/problem/10026) | 적록색약 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/10026.%20%EC%A0%81%EB%A1%9D%EC%83%89%EC%95%BD) |
 | [10163](https://www.acmicpc.net/problem/10163) | 색종이 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/10163.%20%EC%83%89%EC%A2%85%EC%9D%B4) |
 | [10545](https://www.acmicpc.net/problem/10545) | 뚜기뚜기메뚜기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/10545.%20%EB%9A%9C%EA%B8%B0%EB%9A%9C%EA%B8%B0%EB%A9%94%EB%9A%9C%EA%B8%B0) |
-| [10699](https://www.acmicpc.net/problem/10699) | 오늘 날짜 | Python 3 | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/10699.%20%EC%98%A4%EB%8A%98%20%EB%82%A0%EC%A7%9C) |
+| [10699](https://www.acmicpc.net/problem/10699) | 오늘 날짜 | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/10699.%20%EC%98%A4%EB%8A%98%20%EB%82%A0%EC%A7%9C) |
 | [10798](https://www.acmicpc.net/problem/10798) | 세로읽기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/10798.%20%EC%84%B8%EB%A1%9C%EC%9D%BD%EA%B8%B0) |
 | [10811](https://www.acmicpc.net/problem/10811) | 바구니 뒤집기 | Python | - | [보기](%EB%B0%B1%EC%A4%80/Python/10811.%20%EB%B0%94%EA%B5%AC%EB%8B%88%20%EB%92%A4%EC%A7%91%EA%B8%B0) |
 | [10815](https://www.acmicpc.net/problem/10815) | 숫자 카드 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/10815.%20%EC%88%AB%EC%9E%90%20%EC%B9%B4%EB%93%9C) |

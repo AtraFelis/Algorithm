@@ -1675,6 +1675,19 @@
    "time": "25",
    "folder": "Python/10699. 오늘 날짜",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": 4101,
+   "title": "크냐",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "28",
+   "folder": "Python/4101. 크냐",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-20",
