@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 132개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 133개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-20 | [34443. Hack-a-Holics](%EB%B0%B1%EC%A4%80/Python/34443.%20Hack-a-Holics) | Python 3 | 13728 KB | 29 ms |
 | 2026-12-20 | [34446. E-Days Ore Cart Pull](%EB%B0%B1%EC%A4%80/Python/34446.%20E-Days%20Ore%20Cart%20Pull) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-20 | [24262. 알고리즘 수업 - 알고리즘의 수행 시간 1](%EB%B0%B1%EC%A4%80/Python/24262.%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%20%EC%88%98%EC%97%85%20-%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%98%20%EC%88%98%ED%96%89%20%EC%8B%9C%EA%B0%84%201) | Python 3 | 13728 KB | 28 ms |
 | 2026-12-20 | [4101. 크냐](%EB%B0%B1%EC%A4%80/Python/4101.%20%ED%81%AC%EB%83%90) | Python 3 | 13728 KB | 28 ms |
 | 2026-12-20 | [10699. 오늘 날짜](%EB%B0%B1%EC%A4%80/Python/10699.%20%EC%98%A4%EB%8A%98%20%EB%82%A0%EC%A7%9C) | Python 3 | 13728 KB | 25 ms |
-| 2026-12-20 | [7287. 등록](%EB%B0%B1%EC%A4%80/Python/7287.%20%EB%93%B1%EB%A1%9D) | Python 3 | 13728 KB | 28 ms |
 
 <details>
-<summary>전체 목록 (132문제)</summary>
+<summary>전체 목록 (133문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -155,7 +155,8 @@
 | [30804](https://www.acmicpc.net/problem/30804) | 과일 탕후루 | Java | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Java/30804.%20%EA%B3%BC%EC%9D%BC%20%ED%83%95%ED%9B%84%EB%A3%A8) |
 | [32951](https://www.acmicpc.net/problem/32951) | AI 선도대학 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/32951.%20AI%20%EC%84%A0%EB%8F%84%EB%8C%80%ED%95%99) |
 | [33040](https://www.acmicpc.net/problem/33040) | 마작 거신병 1 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/33040.%20%EB%A7%88%EC%9E%91%20%EA%B1%B0%EC%8B%A0%EB%B3%91%201) |
-| [34446](https://www.acmicpc.net/problem/34446) | E-Days Ore Cart Pull | Python 3 | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/34446.%20E-Days%20Ore%20Cart%20Pull) |
+| [34443](https://www.acmicpc.net/problem/34443) | Hack-a-Holics | Python 3 | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/34443.%20Hack-a-Holics) |
+| [34446](https://www.acmicpc.net/problem/34446) | E-Days Ore Cart Pull | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/34446.%20E-Days%20Ore%20Cart%20Pull) |
 
 </details>
 
