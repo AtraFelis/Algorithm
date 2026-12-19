@@ -1596,10 +1596,23 @@
    "folder": "Java/1271. 엄청난 부자2",
    "languages": [
     "Python",
-    "Java 8 (OpenJDK)"
+    "Java"
    ],
    "date": "2026-12-19",
    "updated": "2026-12-19"
+  },
+  {
+   "id": 30804,
+   "title": "과일 탕후루",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "28960",
+   "time": "247",
+   "folder": "Java/30804. 과일 탕후루",
+   "languages": [
+    "Java 8 (OpenJDK)"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20"
   }
  ]
 }
