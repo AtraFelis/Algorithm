@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 127개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 128개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-20 | [7287. 등록](%EB%B0%B1%EC%A4%80/Python/7287.%20%EB%93%B1%EB%A1%9D) | Python 3 | 13728 KB | 28 ms |
 | 2026-12-20 | [2558. A+B - 2](%EB%B0%B1%EC%A4%80/Python/2558.%20A%2BB%20-%202) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-20 | [2742. 기찍 N](%EB%B0%B1%EC%A4%80/Python/2742.%20%EA%B8%B0%EC%B0%8D%20N) | Python 3 | 20108 KB | 38 ms |
 | 2026-12-20 | [1809. Moo](%EB%B0%B1%EC%A4%80/Golfscript/1809.%20Moo) | Golfscript | 85496 KB | 102 ms |
 | 2026-12-20 | [30804. 과일 탕후루](%EB%B0%B1%EC%A4%80/Java/30804.%20%EA%B3%BC%EC%9D%BC%20%ED%83%95%ED%9B%84%EB%A3%A8) | Java 8 (OpenJDK) | 28960 KB | 247 ms |
-| 2026-12-19 | [1271. 엄청난 부자2](%EB%B0%B1%EC%A4%80/Java/1271.%20%EC%97%84%EC%B2%AD%EB%82%9C%20%EB%B6%80%EC%9E%902) | Java 8 (OpenJDK) | 17964 KB | 162 ms |
 
 <details>
-<summary>전체 목록 (127문제)</summary>
+<summary>전체 목록 (128문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -77,7 +77,7 @@
 | [2477](https://www.acmicpc.net/problem/2477) | 참외밭 | Java | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/Java/2477.%20%EC%B0%B8%EC%99%B8%EB%B0%AD) |
 | [2491](https://www.acmicpc.net/problem/2491) | 수열 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/2491.%20%EC%88%98%EC%97%B4) |
 | [2529](https://www.acmicpc.net/problem/2529) | 부등호 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2529.%20%EB%B6%80%EB%93%B1%ED%98%B8) |
-| [2558](https://www.acmicpc.net/problem/2558) | A+B - 2 | Python 3 | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/2558.%20A%2BB%20-%202) |
+| [2558](https://www.acmicpc.net/problem/2558) | A+B - 2 | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/2558.%20A%2BB%20-%202) |
 | [2559](https://www.acmicpc.net/problem/2559) | 수열 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/2559.%20%EC%88%98%EC%97%B4) |
 | [2563](https://www.acmicpc.net/problem/2563) | 색종이 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2563.%20%EC%83%89%EC%A2%85%EC%9D%B4) |
 | [2564](https://www.acmicpc.net/problem/2564) | 경비원 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/2564.%20%EA%B2%BD%EB%B9%84%EC%9B%90) |
@@ -106,6 +106,7 @@
 | [5800](https://www.acmicpc.net/problem/5800) | 성적 통계 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/5800.%20%EC%84%B1%EC%A0%81%20%ED%86%B5%EA%B3%84) |
 | [6054](https://www.acmicpc.net/problem/6054) | 카잉달력 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/6054.%20%EC%B9%B4%EC%9E%89%EB%8B%AC%EB%A0%A5) |
 | [6764](https://www.acmicpc.net/problem/6764) | Sounds fishy! | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/6764.%20Sounds%20fishy!) |
+| [7287](https://www.acmicpc.net/problem/7287) | 등록 | Python 3 | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/7287.%20%EB%93%B1%EB%A1%9D) |
 | [7662](https://www.acmicpc.net/problem/7662) | 이중 우선순위 큐 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/7662.%20%EC%9D%B4%EC%A4%91%20%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84%20%ED%81%90) |
 | [9019](https://www.acmicpc.net/problem/9019) | DSLR | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/9019.%20DSLR) |
 | [9086](https://www.acmicpc.net/problem/9086) | 문자열 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/9086.%20%EB%AC%B8%EC%9E%90%EC%97%B4) |
