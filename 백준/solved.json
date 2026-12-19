@@ -1622,7 +1622,21 @@
    "time": "102",
    "folder": "Golfscript/1809. Moo",
    "languages": [
+    "txt",
     "Golfscript"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": 2742,
+   "title": "기찍 N",
+   "language": "Python 3",
+   "memory": "20108",
+   "time": "38",
+   "folder": "Python/2742. 기찍 N",
+   "languages": [
+    "Python 3"
    ],
    "date": "2026-12-20",
    "updated": "2026-12-20"
