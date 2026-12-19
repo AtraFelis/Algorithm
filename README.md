@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 124개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 125개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-20 | [1809. Moo](%EB%B0%B1%EC%A4%80/Golfscript/1809.%20Moo) | Golfscript | 85496 KB | 102 ms |
 | 2026-12-20 | [30804. 과일 탕후루](%EB%B0%B1%EC%A4%80/Java/30804.%20%EA%B3%BC%EC%9D%BC%20%ED%83%95%ED%9B%84%EB%A3%A8) | Java 8 (OpenJDK) | 28960 KB | 247 ms |
 | 2026-12-19 | [1271. 엄청난 부자2](%EB%B0%B1%EC%A4%80/Java/1271.%20%EC%97%84%EC%B2%AD%EB%82%9C%20%EB%B6%80%EC%9E%902) | Java 8 (OpenJDK) | 17964 KB | 162 ms |
 | 2026-12-19 | [1977. 완전제곱수](%EB%B0%B1%EC%A4%80/Python/1977.%20%EC%99%84%EC%A0%84%EC%A0%9C%EA%B3%B1%EC%88%98) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-19 | [1159. 농구 경기](%EB%B0%B1%EC%A4%80/Python/1159.%20%EB%86%8D%EA%B5%AC%20%EA%B2%BD%EA%B8%B0) | Python 3 | 13728 KB | 28 ms |
-| 2026-12-19 | [2754. 학점계산](%EB%B0%B1%EC%A4%80/Python/2754.%20%ED%95%99%EC%A0%90%EA%B3%84%EC%82%B0) | Python 3 | 13728 KB | 27 ms |
 
 <details>
-<summary>전체 목록 (124문제)</summary>
+<summary>전체 목록 (125문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -54,6 +54,7 @@
 | [1697](https://www.acmicpc.net/problem/1697) | 숨바꼭질 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1697.%20%EC%88%A8%EB%B0%94%EA%BC%AD%EC%A7%88) |
 | [1707](https://www.acmicpc.net/problem/1707) | 이분 그래프 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1707.%20%EC%9D%B4%EB%B6%84%20%EA%B7%B8%EB%9E%98%ED%94%84) |
 | [1753](https://www.acmicpc.net/problem/1753) | 최단경로 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1753.%20%EC%B5%9C%EB%8B%A8%EA%B2%BD%EB%A1%9C) |
+| [1809](https://www.acmicpc.net/problem/1809) | Moo | Golfscript | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Golfscript/1809.%20Moo) |
 | [1865](https://www.acmicpc.net/problem/1865) | 웜홀 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1865.%20%EC%9B%9C%ED%99%80) |
 | [1904](https://www.acmicpc.net/problem/1904) | 01타일 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/1904.%2001%ED%83%80%EC%9D%BC) |
 | [1916](https://www.acmicpc.net/problem/1916) | 최소비용 구하기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1916.%20%EC%B5%9C%EC%86%8C%EB%B9%84%EC%9A%A9%20%EA%B5%AC%ED%95%98%EA%B8%B0) |
@@ -145,7 +146,7 @@
 | [27527](https://www.acmicpc.net/problem/27527) | 배너 걸기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/27527.%20%EB%B0%B0%EB%84%88%20%EA%B1%B8%EA%B8%B0) |
 | [27961](https://www.acmicpc.net/problem/27961) | 고양이는 많을수록 좋다 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/27961.%20%EA%B3%A0%EC%96%91%EC%9D%B4%EB%8A%94%20%EB%A7%8E%EC%9D%84%EC%88%98%EB%A1%9D%20%EC%A2%8B%EB%8B%A4) |
 | [28074](https://www.acmicpc.net/problem/28074) | 모비스 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/28074.%20%EB%AA%A8%EB%B9%84%EC%8A%A4) |
-| [30804](https://www.acmicpc.net/problem/30804) | 과일 탕후루 | Java 8 (OpenJDK) | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Java/30804.%20%EA%B3%BC%EC%9D%BC%20%ED%83%95%ED%9B%84%EB%A3%A8) |
+| [30804](https://www.acmicpc.net/problem/30804) | 과일 탕후루 | Java | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Java/30804.%20%EA%B3%BC%EC%9D%BC%20%ED%83%95%ED%9B%84%EB%A3%A8) |
 | [32951](https://www.acmicpc.net/problem/32951) | AI 선도대학 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/32951.%20AI%20%EC%84%A0%EB%8F%84%EB%8C%80%ED%95%99) |
 | [33040](https://www.acmicpc.net/problem/33040) | 마작 거신병 1 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/33040.%20%EB%A7%88%EC%9E%91%20%EA%B1%B0%EC%8B%A0%EB%B3%91%201) |
 

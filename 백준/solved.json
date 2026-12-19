@@ -1609,7 +1609,20 @@
    "time": "247",
    "folder": "Java/30804. 과일 탕후루",
    "languages": [
-    "Java 8 (OpenJDK)"
+    "Java"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": 1809,
+   "title": "Moo",
+   "language": "Golfscript",
+   "memory": "85496",
+   "time": "102",
+   "folder": "Golfscript/1809. Moo",
+   "languages": [
+    "Golfscript"
    ],
    "date": "2026-12-20",
    "updated": "2026-12-20"
