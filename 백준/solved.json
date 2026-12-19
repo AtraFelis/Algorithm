@@ -1688,6 +1688,19 @@
    "time": "28",
    "folder": "Python/4101. 크냐",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": 24262,
+   "title": "알고리즘 수업 - 알고리즘의 수행 시간 1",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "28",
+   "folder": "Python/24262. 알고리즘 수업 - 알고리즘의 수행 시간 1",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-20",
