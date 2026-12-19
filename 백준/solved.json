@@ -1701,6 +1701,19 @@
    "time": "28",
    "folder": "Python/24262. 알고리즘 수업 - 알고리즘의 수행 시간 1",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": 34446,
+   "title": "E-Days Ore Cart Pull",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "27",
+   "folder": "Python/34446. E-Days Ore Cart Pull",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-20",
