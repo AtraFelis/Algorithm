@@ -1779,6 +1779,19 @@
    "time": "180",
    "folder": "Python/10157. 자리배정",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": 13458,
+   "title": "시험 감독",
+   "language": "Python 3",
+   "memory": "116856",
+   "time": "509",
+   "folder": "Python/13458. 시험 감독",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-21",
