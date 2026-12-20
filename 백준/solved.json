@@ -1753,6 +1753,19 @@
    "time": "27",
    "folder": "Python/2527. 직사각형",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": 2669,
+   "title": "직사각형 네개의 합집합의 면적 구하기",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "31",
+   "folder": "Python/2669. 직사각형 네개의 합집합의 면적 구하기",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-21",
