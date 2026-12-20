@@ -1736,11 +1736,11 @@
    "id": 21758,
    "title": "꿀 따기",
    "language": "Python 3",
-   "memory": "26216",
-   "time": "157",
+   "memory": "23964",
+   "time": "129",
    "folder": "Python/21758. 꿀 따기",
    "languages": [
-    "Python 3"
+    "Python"
    ],
    "date": "2026-12-20",
    "updated": "2026-12-20"

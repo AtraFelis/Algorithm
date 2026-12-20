@@ -13,7 +13,7 @@
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
-| 2026-12-20 | [21758. 꿀 따기](%EB%B0%B1%EC%A4%80/Python/21758.%20%EA%BF%80%20%EB%94%B0%EA%B8%B0) | Python 3 | 26216 KB | 157 ms |
+| 2026-12-20 | [21758. 꿀 따기](%EB%B0%B1%EC%A4%80/Python/21758.%20%EA%BF%80%20%EB%94%B0%EA%B8%B0) | Python 3 | 23964 KB | 129 ms |
 | 2026-12-20 | [34443. Hack-a-Holics](%EB%B0%B1%EC%A4%80/Python/34443.%20Hack-a-Holics) | Python 3 | 13728 KB | 29 ms |
 | 2026-12-20 | [34446. E-Days Ore Cart Pull](%EB%B0%B1%EC%A4%80/Python/34446.%20E-Days%20Ore%20Cart%20Pull) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-20 | [24262. 알고리즘 수업 - 알고리즘의 수행 시간 1](%EB%B0%B1%EC%A4%80/Python/24262.%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%20%EC%88%98%EC%97%85%20-%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%98%20%EC%88%98%ED%96%89%20%EC%8B%9C%EA%B0%84%201) | Python 3 | 13728 KB | 28 ms |
@@ -147,7 +147,7 @@
 | [17825](https://www.acmicpc.net/problem/17825) | 주사위 윷놀이 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/17825.%20%EC%A3%BC%EC%82%AC%EC%9C%84%20%EC%9C%B7%EB%86%80%EC%9D%B4) |
 | [19598](https://www.acmicpc.net/problem/19598) | 최소 회의실 개수 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/19598.%20%EC%B5%9C%EC%86%8C%20%ED%9A%8C%EC%9D%98%EC%8B%A4%20%EA%B0%9C%EC%88%98) |
 | [20529](https://www.acmicpc.net/problem/20529) | 가장 가까운 세 사람의 심리적 거리 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/20529.%20%EA%B0%80%EC%9E%A5%20%EA%B0%80%EA%B9%8C%EC%9A%B4%20%EC%84%B8%20%EC%82%AC%EB%9E%8C%EC%9D%98%20%EC%8B%AC%EB%A6%AC%EC%A0%81%20%EA%B1%B0%EB%A6%AC) |
-| [21758](https://www.acmicpc.net/problem/21758) | 꿀 따기 | Python 3 | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/21758.%20%EA%BF%80%20%EB%94%B0%EA%B8%B0) |
+| [21758](https://www.acmicpc.net/problem/21758) | 꿀 따기 | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/21758.%20%EA%BF%80%20%EB%94%B0%EA%B8%B0) |
 | [24262](https://www.acmicpc.net/problem/24262) | 알고리즘 수업 - 알고리즘의 수행 시간 1 | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/24262.%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%20%EC%88%98%EC%97%85%20-%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%98%20%EC%88%98%ED%96%89%20%EC%8B%9C%EA%B0%84%201) |
 | [25206](https://www.acmicpc.net/problem/25206) | 너의 평점은 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/25206.%20%EB%84%88%EC%9D%98%20%ED%8F%89%EC%A0%90%EC%9D%80) |
 | [27527](https://www.acmicpc.net/problem/27527) | 배너 걸기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/27527.%20%EB%B0%B0%EB%84%88%20%EA%B1%B8%EA%B8%B0) |
