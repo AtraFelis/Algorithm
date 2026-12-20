@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 136개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 137개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-21 | [10157. 자리배정](%EB%B0%B1%EC%A4%80/Python/10157.%20%EC%9E%90%EB%A6%AC%EB%B0%B0%EC%A0%95) | Python 3 | 20260 KB | 180 ms |
 | 2026-12-21 | [2669. 직사각형 네개의 합집합의 면적 구하기](%EB%B0%B1%EC%A4%80/Python/2669.%20%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95%20%EB%84%A4%EA%B0%9C%EC%9D%98%20%ED%95%A9%EC%A7%91%ED%95%A9%EC%9D%98%20%EB%A9%B4%EC%A0%81%20%EA%B5%AC%ED%95%98%EA%B8%B0) | Python 3 | 13728 KB | 31 ms |
 | 2026-12-21 | [2527. 직사각형](%EB%B0%B1%EC%A4%80/Python/2527.%20%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-20 | [21758. 꿀 따기](%EB%B0%B1%EC%A4%80/Python/21758.%20%EA%BF%80%20%EB%94%B0%EA%B8%B0) | Python 3 | 23964 KB | 129 ms |
 | 2026-12-20 | [34443. Hack-a-Holics](%EB%B0%B1%EC%A4%80/Python/34443.%20Hack-a-Holics) | Python 3 | 13728 KB | 29 ms |
-| 2026-12-20 | [34446. E-Days Ore Cart Pull](%EB%B0%B1%EC%A4%80/Python/34446.%20E-Days%20Ore%20Cart%20Pull) | Python 3 | 13728 KB | 27 ms |
 
 <details>
-<summary>전체 목록 (136문제)</summary>
+<summary>전체 목록 (137문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -90,7 +90,7 @@
 | [2628](https://www.acmicpc.net/problem/2628) | 종이자르기 | Java | 2026-12-18 | [보기](%EB%B0%B1%EC%A4%80/Java/2628.%20%EC%A2%85%EC%9D%B4%EC%9E%90%EB%A5%B4%EA%B8%B0) |
 | [2635](https://www.acmicpc.net/problem/2635) | 수 이어가기 | Java | 2026-12-17 | [보기](%EB%B0%B1%EC%A4%80/Java/2635.%20%EC%88%98%20%EC%9D%B4%EC%96%B4%EA%B0%80%EA%B8%B0) |
 | [2667](https://www.acmicpc.net/problem/2667) | 단지번호붙이기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2667.%20%EB%8B%A8%EC%A7%80%EB%B2%88%ED%98%B8%EB%B6%99%EC%9D%B4%EA%B8%B0) |
-| [2669](https://www.acmicpc.net/problem/2669) | 직사각형 네개의 합집합의 면적 구하기 | Python 3 | 2026-12-21 | [보기](%EB%B0%B1%EC%A4%80/Python/2669.%20%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95%20%EB%84%A4%EA%B0%9C%EC%9D%98%20%ED%95%A9%EC%A7%91%ED%95%A9%EC%9D%98%20%EB%A9%B4%EC%A0%81%20%EA%B5%AC%ED%95%98%EA%B8%B0) |
+| [2669](https://www.acmicpc.net/problem/2669) | 직사각형 네개의 합집합의 면적 구하기 | Python | 2026-12-21 | [보기](%EB%B0%B1%EC%A4%80/Python/2669.%20%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95%20%EB%84%A4%EA%B0%9C%EC%9D%98%20%ED%95%A9%EC%A7%91%ED%95%A9%EC%9D%98%20%EB%A9%B4%EC%A0%81%20%EA%B5%AC%ED%95%98%EA%B8%B0) |
 | [2738](https://www.acmicpc.net/problem/2738) | 행렬 덧셈 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2738.%20%ED%96%89%EB%A0%AC%20%EB%8D%A7%EC%85%88) |
 | [2742](https://www.acmicpc.net/problem/2742) | 기찍 N | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/2742.%20%EA%B8%B0%EC%B0%8D%20N) |
 | [2744](https://www.acmicpc.net/problem/2744) | 대소문자 바꾸기 | Python | 2026-12-19 | [보기](%EB%B0%B1%EC%A4%80/Python/2744.%20%EB%8C%80%EC%86%8C%EB%AC%B8%EC%9E%90%20%EB%B0%94%EA%BE%B8%EA%B8%B0) |
@@ -116,6 +116,7 @@
 | [9251](https://www.acmicpc.net/problem/9251) | LCS | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/9251.%20LCS) |
 | [9465](https://www.acmicpc.net/problem/9465) | 스티커 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/9465.%20%EC%8A%A4%ED%8B%B0%EC%BB%A4) |
 | [10026](https://www.acmicpc.net/problem/10026) | 적록색약 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/10026.%20%EC%A0%81%EB%A1%9D%EC%83%89%EC%95%BD) |
+| [10157](https://www.acmicpc.net/problem/10157) | 자리배정 | Python 3 | 2026-12-21 | [보기](%EB%B0%B1%EC%A4%80/Python/10157.%20%EC%9E%90%EB%A6%AC%EB%B0%B0%EC%A0%95) |
 | [10163](https://www.acmicpc.net/problem/10163) | 색종이 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/10163.%20%EC%83%89%EC%A2%85%EC%9D%B4) |
 | [10545](https://www.acmicpc.net/problem/10545) | 뚜기뚜기메뚜기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/10545.%20%EB%9A%9C%EA%B8%B0%EB%9A%9C%EA%B8%B0%EB%A9%94%EB%9A%9C%EA%B8%B0) |
 | [10699](https://www.acmicpc.net/problem/10699) | 오늘 날짜 | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/10699.%20%EC%98%A4%EB%8A%98%20%EB%82%A0%EC%A7%9C) |
