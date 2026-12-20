@@ -1727,6 +1727,19 @@
    "time": "29",
    "folder": "Python/34443. Hack-a-Holics",
    "languages": [
+    "Python"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": 21758,
+   "title": "꿀 따기",
+   "language": "Python 3",
+   "memory": "26216",
+   "time": "157",
+   "folder": "Python/21758. 꿀 따기",
+   "languages": [
     "Python 3"
    ],
    "date": "2026-12-20",
