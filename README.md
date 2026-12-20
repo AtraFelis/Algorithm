@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 134개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 135개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-21 | [2527. 직사각형](%EB%B0%B1%EC%A4%80/Python/2527.%20%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-20 | [21758. 꿀 따기](%EB%B0%B1%EC%A4%80/Python/21758.%20%EA%BF%80%20%EB%94%B0%EA%B8%B0) | Python 3 | 23964 KB | 129 ms |
 | 2026-12-20 | [34443. Hack-a-Holics](%EB%B0%B1%EC%A4%80/Python/34443.%20Hack-a-Holics) | Python 3 | 13728 KB | 29 ms |
 | 2026-12-20 | [34446. E-Days Ore Cart Pull](%EB%B0%B1%EC%A4%80/Python/34446.%20E-Days%20Ore%20Cart%20Pull) | Python 3 | 13728 KB | 27 ms |
 | 2026-12-20 | [24262. 알고리즘 수업 - 알고리즘의 수행 시간 1](%EB%B0%B1%EC%A4%80/Python/24262.%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%20%EC%88%98%EC%97%85%20-%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%98%20%EC%88%98%ED%96%89%20%EC%8B%9C%EA%B0%84%201) | Python 3 | 13728 KB | 28 ms |
-| 2026-12-20 | [4101. 크냐](%EB%B0%B1%EC%A4%80/Python/4101.%20%ED%81%AC%EB%83%90) | Python 3 | 13728 KB | 28 ms |
 
 <details>
-<summary>전체 목록 (134문제)</summary>
+<summary>전체 목록 (135문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -76,6 +76,7 @@
 | [2470](https://www.acmicpc.net/problem/2470) | 두 용액 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2470.%20%EB%91%90%20%EC%9A%A9%EC%95%A1) |
 | [2477](https://www.acmicpc.net/problem/2477) | 참외밭 | Java | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/Java/2477.%20%EC%B0%B8%EC%99%B8%EB%B0%AD) |
 | [2491](https://www.acmicpc.net/problem/2491) | 수열 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/2491.%20%EC%88%98%EC%97%B4) |
+| [2527](https://www.acmicpc.net/problem/2527) | 직사각형 | Python 3 | 2026-12-21 | [보기](%EB%B0%B1%EC%A4%80/Python/2527.%20%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95) |
 | [2529](https://www.acmicpc.net/problem/2529) | 부등호 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2529.%20%EB%B6%80%EB%93%B1%ED%98%B8) |
 | [2558](https://www.acmicpc.net/problem/2558) | A+B - 2 | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/2558.%20A%2BB%20-%202) |
 | [2559](https://www.acmicpc.net/problem/2559) | 수열 | Java | 2026-12-15 | [보기](%EB%B0%B1%EC%A4%80/Java/2559.%20%EC%88%98%EC%97%B4) |
@@ -161,5 +162,5 @@
 
 </details>
 
-<sub><a href="https://chromewebstore.google.com/detail/pdjmlcldkjegbmgapbklccfeffggnbhn">백준 확장 프로그램</a>이 맞았습니다!!를 받을 때마다 이 부분을 고칩니다. 마지막 갱신 2026-12-20</sub>
+<sub><a href="https://chromewebstore.google.com/detail/pdjmlcldkjegbmgapbklccfeffggnbhn">백준 확장 프로그램</a>이 맞았습니다!!를 받을 때마다 이 부분을 고칩니다. 마지막 갱신 2026-12-21</sub>
 <!-- boj-extension:end -->

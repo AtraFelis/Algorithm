@@ -1744,6 +1744,19 @@
    ],
    "date": "2026-12-20",
    "updated": "2026-12-20"
+  },
+  {
+   "id": 2527,
+   "title": "직사각형",
+   "language": "Python 3",
+   "memory": "13728",
+   "time": "27",
+   "folder": "Python/2527. 직사각형",
+   "languages": [
+    "Python 3"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21"
   }
  ]
 }
