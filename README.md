@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 139개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 140개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-22 | [3190. 뱀](%EB%B0%B1%EC%A4%80/Java/3190.%20%EB%B1%80) | Java 8 (OpenJDK) | 14748 KB | 122 ms |
 | 2026-12-21 | [1038. 감소하는 수](%EB%B0%B1%EC%A4%80/Java/1038.%20%EA%B0%90%EC%86%8C%ED%95%98%EB%8A%94%20%EC%88%98) | Java 8 (OpenJDK) | 14660 KB | 109 ms |
 | 2026-12-21 | [13458. 시험 감독](%EB%B0%B1%EC%A4%80/Python/13458.%20%EC%8B%9C%ED%97%98%20%EA%B0%90%EB%8F%85) | Python 3 | 116856 KB | 509 ms |
 | 2026-12-21 | [10157. 자리배정](%EB%B0%B1%EC%A4%80/Python/10157.%20%EC%9E%90%EB%A6%AC%EB%B0%B0%EC%A0%95) | Python 3 | 20260 KB | 180 ms |
 | 2026-12-21 | [2669. 직사각형 네개의 합집합의 면적 구하기](%EB%B0%B1%EC%A4%80/Python/2669.%20%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95%20%EB%84%A4%EA%B0%9C%EC%9D%98%20%ED%95%A9%EC%A7%91%ED%95%A9%EC%9D%98%20%EB%A9%B4%EC%A0%81%20%EA%B5%AC%ED%95%98%EA%B8%B0) | Python 3 | 13728 KB | 31 ms |
-| 2026-12-21 | [2527. 직사각형](%EB%B0%B1%EC%A4%80/Python/2527.%20%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95) | Python 3 | 13728 KB | 27 ms |
 
 <details>
-<summary>전체 목록 (139문제)</summary>
+<summary>전체 목록 (140문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -30,7 +30,7 @@
 | [1010](https://www.acmicpc.net/problem/1010) | 다리 놓기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1010.%20%EB%8B%A4%EB%A6%AC%20%EB%86%93%EA%B8%B0) |
 | [1011](https://www.acmicpc.net/problem/1011) | Fly me to the Alpha Centauri | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1011.%20Fly%20me%20to%20the%20Alpha%20Centauri) |
 | [1018](https://www.acmicpc.net/problem/1018) | 체스판 다시 칠하기 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1018.%20%EC%B2%B4%EC%8A%A4%ED%8C%90%20%EB%8B%A4%EC%8B%9C%20%EC%B9%A0%ED%95%98%EA%B8%B0) |
-| [1038](https://www.acmicpc.net/problem/1038) | 감소하는 수 | Java 8 (OpenJDK) | 2026-12-21 | [보기](%EB%B0%B1%EC%A4%80/Java/1038.%20%EA%B0%90%EC%86%8C%ED%95%98%EB%8A%94%20%EC%88%98) |
+| [1038](https://www.acmicpc.net/problem/1038) | 감소하는 수 | Java | 2026-12-21 | [보기](%EB%B0%B1%EC%A4%80/Java/1038.%20%EA%B0%90%EC%86%8C%ED%95%98%EB%8A%94%20%EC%88%98) |
 | [1043](https://www.acmicpc.net/problem/1043) | 거짓말 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1043.%20%EA%B1%B0%EC%A7%93%EB%A7%90) |
 | [1051](https://www.acmicpc.net/problem/1051) | 숫자 정사각형 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/1051.%20%EC%88%AB%EC%9E%90%20%EC%A0%95%EC%82%AC%EA%B0%81%ED%98%95) |
 | [1075](https://www.acmicpc.net/problem/1075) | 나누기 | Java | 2026-12-14 | [보기](%EB%B0%B1%EC%A4%80/Java/1075.%20%EB%82%98%EB%88%84%EA%B8%B0) |
@@ -100,6 +100,7 @@
 | [2776](https://www.acmicpc.net/problem/2776) | 암기왕 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2776.%20%EC%95%94%EA%B8%B0%EC%99%95) |
 | [2941](https://www.acmicpc.net/problem/2941) | 크로아티아 알파벳 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2941.%20%ED%81%AC%EB%A1%9C%EC%95%84%ED%8B%B0%EC%95%84%20%EC%95%8C%ED%8C%8C%EB%B2%B3) |
 | [3054](https://www.acmicpc.net/problem/3054) | 피터팬 프레임 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/3054.%20%ED%94%BC%ED%84%B0%ED%8C%AC%20%ED%94%84%EB%A0%88%EC%9E%84) |
+| [3190](https://www.acmicpc.net/problem/3190) | 뱀 | Java 8 (OpenJDK) | 2026-12-22 | [보기](%EB%B0%B1%EC%A4%80/Java/3190.%20%EB%B1%80) |
 | [3273](https://www.acmicpc.net/problem/3273) | 두 수의 합 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/3273.%20%EB%91%90%20%EC%88%98%EC%9D%98%20%ED%95%A9) |
 | [4101](https://www.acmicpc.net/problem/4101) | 크냐 | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/4101.%20%ED%81%AC%EB%83%90) |
 | [4358](https://www.acmicpc.net/problem/4358) | 생태학 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/4358.%20%EC%83%9D%ED%83%9C%ED%95%99) |
@@ -166,5 +167,5 @@
 
 </details>
 
-<sub><a href="https://chromewebstore.google.com/detail/pdjmlcldkjegbmgapbklccfeffggnbhn">백준 확장 프로그램</a>이 맞았습니다!!를 받을 때마다 이 부분을 고칩니다. 마지막 갱신 2026-12-21</sub>
+<sub><a href="https://chromewebstore.google.com/detail/pdjmlcldkjegbmgapbklccfeffggnbhn">백준 확장 프로그램</a>이 맞았습니다!!를 받을 때마다 이 부분을 고칩니다. 마지막 갱신 2026-12-22</sub>
 <!-- boj-extension:end -->
