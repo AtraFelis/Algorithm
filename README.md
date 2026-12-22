@@ -7,20 +7,20 @@
 ---
 
 <!-- boj-extension:start -->
-![백준 풀이 통계: 맞은 문제 140개](%EB%B0%B1%EC%A4%80/stats.svg)
+![백준 풀이 통계: 맞은 문제 141개](%EB%B0%B1%EC%A4%80/stats.svg)
 
 ## 최근에 맞은 문제
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
+| 2026-12-22 | [11559. Puyo Puyo](%EB%B0%B1%EC%A4%80/Java/11559.%20Puyo%20Puyo) | Java 8 (OpenJDK) | 14456 KB | 98 ms |
 | 2026-12-22 | [3190. 뱀](%EB%B0%B1%EC%A4%80/Java/3190.%20%EB%B1%80) | Java 8 (OpenJDK) | 14748 KB | 122 ms |
 | 2026-12-21 | [1038. 감소하는 수](%EB%B0%B1%EC%A4%80/Java/1038.%20%EA%B0%90%EC%86%8C%ED%95%98%EB%8A%94%20%EC%88%98) | Java 8 (OpenJDK) | 14660 KB | 109 ms |
 | 2026-12-21 | [13458. 시험 감독](%EB%B0%B1%EC%A4%80/Python/13458.%20%EC%8B%9C%ED%97%98%20%EA%B0%90%EB%8F%85) | Python 3 | 116856 KB | 509 ms |
 | 2026-12-21 | [10157. 자리배정](%EB%B0%B1%EC%A4%80/Python/10157.%20%EC%9E%90%EB%A6%AC%EB%B0%B0%EC%A0%95) | Python 3 | 20260 KB | 180 ms |
-| 2026-12-21 | [2669. 직사각형 네개의 합집합의 면적 구하기](%EB%B0%B1%EC%A4%80/Python/2669.%20%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95%20%EB%84%A4%EA%B0%9C%EC%9D%98%20%ED%95%A9%EC%A7%91%ED%95%A9%EC%9D%98%20%EB%A9%B4%EC%A0%81%20%EA%B5%AC%ED%95%98%EA%B8%B0) | Python 3 | 13728 KB | 31 ms |
 
 <details>
-<summary>전체 목록 (140문제)</summary>
+<summary>전체 목록 (141문제)</summary>
 
 | 번호 | 제목 | 언어 | 처음 맞은 날 | 코드 |
 |---:|---|---|---|---|
@@ -100,7 +100,7 @@
 | [2776](https://www.acmicpc.net/problem/2776) | 암기왕 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2776.%20%EC%95%94%EA%B8%B0%EC%99%95) |
 | [2941](https://www.acmicpc.net/problem/2941) | 크로아티아 알파벳 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/2941.%20%ED%81%AC%EB%A1%9C%EC%95%84%ED%8B%B0%EC%95%84%20%EC%95%8C%ED%8C%8C%EB%B2%B3) |
 | [3054](https://www.acmicpc.net/problem/3054) | 피터팬 프레임 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/3054.%20%ED%94%BC%ED%84%B0%ED%8C%AC%20%ED%94%84%EB%A0%88%EC%9E%84) |
-| [3190](https://www.acmicpc.net/problem/3190) | 뱀 | Java 8 (OpenJDK) | 2026-12-22 | [보기](%EB%B0%B1%EC%A4%80/Java/3190.%20%EB%B1%80) |
+| [3190](https://www.acmicpc.net/problem/3190) | 뱀 | Java | 2026-12-22 | [보기](%EB%B0%B1%EC%A4%80/Java/3190.%20%EB%B1%80) |
 | [3273](https://www.acmicpc.net/problem/3273) | 두 수의 합 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/3273.%20%EB%91%90%20%EC%88%98%EC%9D%98%20%ED%95%A9) |
 | [4101](https://www.acmicpc.net/problem/4101) | 크냐 | Python | 2026-12-20 | [보기](%EB%B0%B1%EC%A4%80/Python/4101.%20%ED%81%AC%EB%83%90) |
 | [4358](https://www.acmicpc.net/problem/4358) | 생태학 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/4358.%20%EC%83%9D%ED%83%9C%ED%95%99) |
@@ -131,6 +131,7 @@
 | [11286](https://www.acmicpc.net/problem/11286) | 절댓값 힙 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/11286.%20%EC%A0%88%EB%8C%93%EA%B0%92%20%ED%9E%99) |
 | [11399](https://www.acmicpc.net/problem/11399) | ATM | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/11399.%20ATM) |
 | [11430](https://www.acmicpc.net/problem/11430) | 경로 찾기 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/11430.%20%EA%B2%BD%EB%A1%9C%20%EC%B0%BE%EA%B8%B0) |
+| [11559](https://www.acmicpc.net/problem/11559) | Puyo Puyo | Java 8 (OpenJDK) | 2026-12-22 | [보기](%EB%B0%B1%EC%A4%80/Java/11559.%20Puyo%20Puyo) |
 | [11660](https://www.acmicpc.net/problem/11660) | 구간 합 구하기 5 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/11660.%20%EA%B5%AC%EA%B0%84%20%ED%95%A9%20%EA%B5%AC%ED%95%98%EA%B8%B0%205) |
 | [11663](https://www.acmicpc.net/problem/11663) | 선분 위의 점 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/11663.%20%EC%84%A0%EB%B6%84%20%EC%9C%84%EC%9D%98%20%EC%A0%90) |
 | [11687](https://www.acmicpc.net/problem/11687) | 팩토리얼 0의 개수 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/11687.%20%ED%8C%A9%ED%86%A0%EB%A6%AC%EC%96%BC%200%EC%9D%98%20%EA%B0%9C%EC%88%98) |

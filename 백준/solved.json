@@ -1818,6 +1818,19 @@
    "time": "122",
    "folder": "Java/3190. 뱀",
    "languages": [
+    "Java"
+   ],
+   "date": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": 11559,
+   "title": "Puyo Puyo",
+   "language": "Java 8 (OpenJDK)",
+   "memory": "14456",
+   "time": "98",
+   "folder": "Java/11559. Puyo Puyo",
+   "languages": [
     "Java 8 (OpenJDK)"
    ],
    "date": "2026-12-22",
