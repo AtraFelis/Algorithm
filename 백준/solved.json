@@ -1827,11 +1827,11 @@
    "id": 11559,
    "title": "Puyo Puyo",
    "language": "Java 8 (OpenJDK)",
-   "memory": "14456",
-   "time": "98",
+   "memory": "14448",
+   "time": "96",
    "folder": "Java/11559. Puyo Puyo",
    "languages": [
-    "Java 8 (OpenJDK)"
+    "Java"
    ],
    "date": "2026-12-22",
    "updated": "2026-12-22"

@@ -13,7 +13,7 @@
 
 | 날짜 | 문제 | 언어 | 메모리 | 시간 |
 |---|---|---|---:|---:|
-| 2026-12-22 | [11559. Puyo Puyo](%EB%B0%B1%EC%A4%80/Java/11559.%20Puyo%20Puyo) | Java 8 (OpenJDK) | 14456 KB | 98 ms |
+| 2026-12-22 | [11559. Puyo Puyo](%EB%B0%B1%EC%A4%80/Java/11559.%20Puyo%20Puyo) | Java 8 (OpenJDK) | 14448 KB | 96 ms |
 | 2026-12-22 | [3190. 뱀](%EB%B0%B1%EC%A4%80/Java/3190.%20%EB%B1%80) | Java 8 (OpenJDK) | 14748 KB | 122 ms |
 | 2026-12-21 | [1038. 감소하는 수](%EB%B0%B1%EC%A4%80/Java/1038.%20%EA%B0%90%EC%86%8C%ED%95%98%EB%8A%94%20%EC%88%98) | Java 8 (OpenJDK) | 14660 KB | 109 ms |
 | 2026-12-21 | [13458. 시험 감독](%EB%B0%B1%EC%A4%80/Python/13458.%20%EC%8B%9C%ED%97%98%20%EA%B0%90%EB%8F%85) | Python 3 | 116856 KB | 509 ms |
@@ -131,7 +131,7 @@
 | [11286](https://www.acmicpc.net/problem/11286) | 절댓값 힙 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/11286.%20%EC%A0%88%EB%8C%93%EA%B0%92%20%ED%9E%99) |
 | [11399](https://www.acmicpc.net/problem/11399) | ATM | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/11399.%20ATM) |
 | [11430](https://www.acmicpc.net/problem/11430) | 경로 찾기 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/11430.%20%EA%B2%BD%EB%A1%9C%20%EC%B0%BE%EA%B8%B0) |
-| [11559](https://www.acmicpc.net/problem/11559) | Puyo Puyo | Java 8 (OpenJDK) | 2026-12-22 | [보기](%EB%B0%B1%EC%A4%80/Java/11559.%20Puyo%20Puyo) |
+| [11559](https://www.acmicpc.net/problem/11559) | Puyo Puyo | Java | 2026-12-22 | [보기](%EB%B0%B1%EC%A4%80/Java/11559.%20Puyo%20Puyo) |
 | [11660](https://www.acmicpc.net/problem/11660) | 구간 합 구하기 5 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/11660.%20%EA%B5%AC%EA%B0%84%20%ED%95%A9%20%EA%B5%AC%ED%95%98%EA%B8%B0%205) |
 | [11663](https://www.acmicpc.net/problem/11663) | 선분 위의 점 | Java | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/Java/11663.%20%EC%84%A0%EB%B6%84%20%EC%9C%84%EC%9D%98%20%EC%A0%90) |
 | [11687](https://www.acmicpc.net/problem/11687) | 팩토리얼 0의 개수 | C | 2026-12-13 | [보기](%EB%B0%B1%EC%A4%80/C/11687.%20%ED%8C%A9%ED%86%A0%EB%A6%AC%EC%96%BC%200%EC%9D%98%20%EA%B0%9C%EC%88%98) |

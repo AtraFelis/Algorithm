@@ -9,8 +9,6 @@ public class Main {
     static final int[] DC = { 1, 0, -1, 0 };
 
     static char[][] field;
-    static int ans = 0;
-
     public static class Puyo {
         int r, c;
         char color;
@@ -30,6 +28,7 @@ public class Main {
             field[i] = br.readLine().toCharArray();
         }
 
+        int ans = 0;
         while (chain()) {
             fallPuyo();
             ans++;
